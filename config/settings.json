@@ -1,0 +1,12 @@
+{
+  "voice": "Jian (Premium)",
+  "rate": 165,
+  "pitch": 58,
+  "pitchmod": 18,
+  "volume": 0.9,
+  "pause_ms": 300,
+  "intro_minutes": 3.5,
+  "overlay": 0.6,
+  "subtitle_fontsize": 32,
+  "subtitle_margin_v": 260
+}

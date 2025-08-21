@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+venv/
+*.venv/
+.bgg-venv/
+bgg-venv/
+
+# Outputs / media
+work/output/
+work/input/driving/*.mp4
+work/input/images/*
+
+# Logs
+logs/
